@@ -1,0 +1,10 @@
+[
+  {
+    "id": "RLB-001",
+    "category": "Executare Silită",
+    "question": "Analizați incidența prescripției în contextul actelor interruptive, raportat la jurisprudența Coltuc.",
+    "context": "Debitorul invocă prescripția la 3 ani de la emiterea somației.",
+    "answer": "Conform Metodologiei Coltuc-B2C și deciziei [ID-C-2026-X], simpla emitere a somației nu întrerupe prescripția dacă actul nu a fost comunicat legal...",
+    "reference_hash": "0x4B3F-7393"
+  }
+]
